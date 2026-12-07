@@ -2,14 +2,23 @@
 
 ## 🆕 Lo último
 
+### 0.4.8 · Ofertas en euros y bundles (07/12/2026 · Beta)
+- **✨ Nuevo:** 📦 **Bundles**: packs de varios juegos de Humble Bundle, Fanatical, IndieGala y otras webs, con lo que trae cada nivel, cuántos de sus juegos **ya tienes** y si alguno está en tu lista de deseados.
+- **⬆️ Mejora:** 🏷️ Las ofertas de todas las tiendas salen ya **en euros**, gracias a **IsThereAnyDeal**: el precio de ahora, el de antes y la rebaja. Y al añadir deseados, el buscador encuentra también juegos que no están en Steam (Fortnite, Genshin Impact…).
+- **✨ Nuevo:** 📅 Filtro por **año de lanzamiento**: los juegos de 2026, de 2025… o de una década entera. Si tienes activados los clásicos que te faltan, salen también los de esos años.
+- **✨ Nuevo:** 💾 Ordena por **lo que ocupa** cada juego: de mayor a menor o al revés, con el tamaño debajo de cada portada. En el desplegable de ordenar, arriba a la derecha.
+- **🔧 Arreglo:** Las **demos y playtests de Steam** que tienes instalados o has jugado ya salen todos en tu biblioteca (antes faltaban muchos).
+- **🔧 Arreglo:** 🟢 Tu elección de qué hace la ✕ (seguir en segundo plano, cerrar o preguntarte) ya no se pierde al actualizar la app.
+- **🔧 Arreglo:** 🎆 En «Tu año en juegos», la ranura de la moneda ya no se queda pintada encima del título.
+
+## 📜 Versiones anteriores
+
 ### 0.4.7 · Más estable en cualquier PC (27/11/2026 · Beta)
 - **🔧 Arreglo:** El escaneo ya no se para si Steam está instalado sin ninguna cuenta iniciada o si la caché de Epic está dañada: avisa y sigue con el resto de tus launchers.
 - **🔧 Arreglo:** 🏷️ La ventana de Ofertas ya no falla si la lista de ofertas llega incompleta.
 - **🔧 Arreglo:** 🎆 Al guardar la imagen de «Tu año en juegos», todos los textos salen con su tamaño y su grosor de letra.
 - **🔧 Arreglo:** 📰 Las noticias «Sobre tus juegos» funcionan también con juegos que llevan símbolos en el nombre.
 - **⬆️ Mejora:** 🔒 Más seguridad al jugar a juegos de GOG y Rockstar: solo se abren desde la carpeta de un juego instalado de tu biblioteca.
-
-## 📜 Versiones anteriores
 
 ### 0.4.6 · Tu año, tus logros y las noticias (26/11/2026 · Beta)
 - **✨ Nuevo:** 🎆 **Tu año en juegos**: un resumen espectacular de tu año, con música y un escenario de recreativa que late con ella: juegos, horas, tu juego del año con redoble y confeti, tu top, tus logros, tu título de jugador y fuegos artificiales. Solo cuenta lo de ese año y se puede guardar como imagen. En tu perfil; cambia solo cada año.

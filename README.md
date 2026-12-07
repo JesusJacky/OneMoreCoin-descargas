@@ -53,13 +53,15 @@ tecnicismos en las [preguntas frecuentes](#-preguntas-frecuentes).
 - **Está en fase beta:** funciona, pero puede tener algún fallo. Si ves uno, cuéntalo desde «💬 Sugerencias» en la propia app.
 
 <!-- NOVEDADES:INICIO -->
-## 🆕 Lo nuevo en la versión 0.4.7 · Más estable en cualquier PC
+## 🆕 Lo nuevo en la versión 0.4.8 · Ofertas en euros y bundles
 
-- **🔧 Arreglo:** El escaneo ya no se para si Steam está instalado sin ninguna cuenta iniciada o si la caché de Epic está dañada: avisa y sigue con el resto de tus launchers.
-- **🔧 Arreglo:** 🏷️ La ventana de Ofertas ya no falla si la lista de ofertas llega incompleta.
-- **🔧 Arreglo:** 🎆 Al guardar la imagen de «Tu año en juegos», todos los textos salen con su tamaño y su grosor de letra.
-- **🔧 Arreglo:** 📰 Las noticias «Sobre tus juegos» funcionan también con juegos que llevan símbolos en el nombre.
-- **⬆️ Mejora:** 🔒 Más seguridad al jugar a juegos de GOG y Rockstar: solo se abren desde la carpeta de un juego instalado de tu biblioteca.
+- **✨ Nuevo:** 📦 **Bundles**: packs de varios juegos de Humble Bundle, Fanatical, IndieGala y otras webs, con lo que trae cada nivel, cuántos de sus juegos **ya tienes** y si alguno está en tu lista de deseados.
+- **⬆️ Mejora:** 🏷️ Las ofertas de todas las tiendas salen ya **en euros**, gracias a **IsThereAnyDeal**: el precio de ahora, el de antes y la rebaja. Y al añadir deseados, el buscador encuentra también juegos que no están en Steam (Fortnite, Genshin Impact…).
+- **✨ Nuevo:** 📅 Filtro por **año de lanzamiento**: los juegos de 2026, de 2025… o de una década entera. Si tienes activados los clásicos que te faltan, salen también los de esos años.
+- **✨ Nuevo:** 💾 Ordena por **lo que ocupa** cada juego: de mayor a menor o al revés, con el tamaño debajo de cada portada. En el desplegable de ordenar, arriba a la derecha.
+- **🔧 Arreglo:** Las **demos y playtests de Steam** que tienes instalados o has jugado ya salen todos en tu biblioteca (antes faltaban muchos).
+- **🔧 Arreglo:** 🟢 Tu elección de qué hace la ✕ (seguir en segundo plano, cerrar o preguntarte) ya no se pierde al actualizar la app.
+- **🔧 Arreglo:** 🎆 En «Tu año en juegos», la ranura de la moneda ya no se queda pintada encima del título.
 
 **[📜 Todas las novedades, versión a versión →](NOVEDADES.md)**
 <!-- NOVEDADES:FIN -->
@@ -181,21 +183,22 @@ Para el que no tiene ganas de mirar tienda por tienda: One More Coin **rastrea p
 GOG, Humble, Fanatical y más, **te avisa** cuando hay algo que te interesa y lo junta **todo en una ventana**, por secciones.
 
 - 🎁 **Gratis:** los juegos que se pueden conseguir **gratis para siempre** ahora mismo, en Steam, Epic, GOG, itch.io… (y si quieres, también en móvil y consola).
-- 🏷️ **Ofertas:** las mejores rebajas de **Steam, GOG, Humble, Fanatical, Epic, Green Man Gaming…**, con **filtro por tienda** y orden por descuento o precio.
+- 🏷️ **Ofertas:** las mejores rebajas de **Steam, GOG, Humble, Fanatical, Epic, Green Man Gaming…**, **todas en euros**, con **filtro por tienda** y orden por descuento o precio.
   Las **rebajas destacadas de Steam**, en euros y con la cuenta atrás de cuándo terminan (las de un día o de fin de semana).
 - ✨ **Para ti:** juegos **recomendados a tu medida**, a partir de **tus horas de juego** y de **los juegos que ya tienes**: los de **las sagas que ya juegas**
   y aún te faltan (¿tienes Dark Souls III? te enseña el resto de la saga), con los que están en oferta destacados, y ofertas de **los géneros a
   los que más horas dedicas**, distintas cada día. **No es intrusivo:** todo se calcula **en tu PC**; tu biblioteca y tus horas no salen de él
   (solo se consulta a Wikidata, por su código, de qué saga o género es cada juego).
-- 📦 **Bundles:** packs de varios juegos a precio de risa, con los juegos que trae cada uno *(muy pronto)*.
+- 📦 **Bundles:** packs de varios juegos a precio de risa (Humble Bundle, Fanatical, IndieGala…), con lo que trae cada nivel, **cuántos de sus juegos ya tienes** y si alguno está en tu lista de deseados.
 - ⭐ **Tus deseados:** apunta los juegos que quieres y te avisa cuando **bajan de precio** o se **regalan**. Y si alguno aparece ya en tu biblioteca, te lo dice.
 
 <div align="center">
 <img src="capturas/12-ofertas.png" width="49%" alt="Ofertas de las tiendas y rebajas de Steam">
 <img src="capturas/15-gratis.png" width="49%" alt="Juegos gratis de todas las plataformas">
+<img src="capturas/25-bundles.png" width="49%" alt="Bundles: packs de varios juegos, con los que ya tienes">
 </div>
 
-<sub>One More Coin no vende juegos ni cobra comisiones: cada oferta te lleva a su tienda. Precios de Steam en euros; los del resto de tiendas, en dólares (vienen de <a href="https://www.cheapshark.com">CheapShark</a>, que solo trabaja en dólares). Juegos gratis gracias a <a href="https://www.gamerpower.com">GamerPower</a>.</sub>
+<sub>One More Coin no vende juegos ni cobra comisiones: cada oferta te lleva a su tienda. Precios en euros: los de Steam, de la propia tienda de Steam; los del resto de tiendas y los bundles, de <a href="https://isthereanydeal.com">IsThereAnyDeal</a> (siempre el precio del momento). Juegos gratis gracias a <a href="https://www.gamerpower.com">GamerPower</a>.</sub>
 
 ## 🎨 Más de 60 estilos para tu biblioteca
 
@@ -221,7 +224,7 @@ El botón **«Analizar mi equipo»** te dice si te conviene. Funciona desde un I
 |---|---|
 | 🏆 **Logros** de Steam y GOG: cuáles tienes, cuándo y cuáles te faltan | 🏛️ **Colección de clásicos**: más de 230 juegos que hicieron historia, cada uno con su historia (y la de su remake); los que te faltan salen apagados hasta que los consigues |
 | 📖 **Fichas completas**: descripción, capturas, vídeos y la insignia **GOTY** de los Juegos del Año | 🗣️ **Qué dice el fandom**: el resumen de lo que opinan jugadores y crítica |
-| 🔍 **Filtros de todo tipo**: tienda, género, cooperativo, PvP, sin estrenar, nota… | ✍️ **Tu nivel y tu crítica** para cada juego |
+| 🔍 **Filtros de todo tipo**: tienda, género, año de lanzamiento, cooperativo, PvP, sin estrenar, nota… y ordénalos hasta por lo que ocupan | ✍️ **Tu nivel y tu crítica** para cada juego |
 | 🔄 **Se actualiza sola**: tu biblioteca y la propia app | 🐢 **Modo ligero** para PCs antiguos, con **análisis de tu equipo** |
 | ➕ **Añade a mano** lo que una tienda no guarde en el PC | 📖 **Guía** de todo lo que hace, con un botón «Llévame» a cada cosa, y las **novedades** de cada versión |
 | 🟢 **Segundo plano** junto al reloj (opcional) y elige qué hace la ✕ de la ventana | 🗂️ **Tus listas** y 📌 **tu progreso** en cada juego, con sus filtros |
