@@ -2,6 +2,13 @@
 
 ## 🆕 Lo último
 
+### 0.4.9 · Epic vuelve y arranque con el PC (12/12/2026 · Beta)
+- **🔧 Arreglo:** 🎮 Tus juegos de **Epic Games** vuelven a salir con el **launcher nuevo de Epic** (diciembre de 2026), que había cambiado de sitio la lista de tus juegos. Y ahora también se ve lo que ocupa cada uno y cuándo jugaste por última vez.
+- **✨ Nuevo:** 🛟 **Red de seguridad para todos los launchers**: si uno se actualiza y de pronto no se pueden leer tus juegos, One More Coin sigue enseñando los de la última vez (hasta 30 días) y te avisa encima de la biblioteca. Así nada desaparece de un día para otro.
+- **⬆️ Mejora:** 🚀 En 🪙 → Ajustes eliges con dos botones si la app **se abre sola al encender el PC** o no, igual que eliges qué hace la ✕. Y si lo cambias desde Windows, la app lo enseña tal cual.
+
+## 📜 Versiones anteriores
+
 ### 0.4.8 · Ofertas en euros y bundles (07/12/2026 · Beta)
 - **✨ Nuevo:** 📦 **Bundles**: packs de varios juegos de Humble Bundle, Fanatical, IndieGala y otras webs, con lo que trae cada nivel, cuántos de sus juegos **ya tienes** y si alguno está en tu lista de deseados.
 - **⬆️ Mejora:** 🏷️ Las ofertas de todas las tiendas salen ya **en euros**, gracias a **IsThereAnyDeal**: el precio de ahora, el de antes y la rebaja. Y al añadir deseados, el buscador encuentra también juegos que no están en Steam (Fortnite, Genshin Impact…).
@@ -10,8 +17,6 @@
 - **🔧 Arreglo:** Las **demos y playtests de Steam** que tienes instalados o has jugado ya salen todos en tu biblioteca (antes faltaban muchos).
 - **🔧 Arreglo:** 🟢 Tu elección de qué hace la ✕ (seguir en segundo plano, cerrar o preguntarte) ya no se pierde al actualizar la app.
 - **🔧 Arreglo:** 🎆 En «Tu año en juegos», la ranura de la moneda ya no se queda pintada encima del título.
-
-## 📜 Versiones anteriores
 
 ### 0.4.7 · Más estable en cualquier PC (27/11/2026 · Beta)
 - **🔧 Arreglo:** El escaneo ya no se para si Steam está instalado sin ninguna cuenta iniciada o si la caché de Epic está dañada: avisa y sigue con el resto de tus launchers.

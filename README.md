@@ -53,15 +53,11 @@ tecnicismos en las [preguntas frecuentes](#-preguntas-frecuentes).
 - **Está en fase beta:** funciona, pero puede tener algún fallo. Si ves uno, cuéntalo desde «💬 Sugerencias» en la propia app.
 
 <!-- NOVEDADES:INICIO -->
-## 🆕 Lo nuevo en la versión 0.4.8 · Ofertas en euros y bundles
+## 🆕 Lo nuevo en la versión 0.4.9 · Epic vuelve y arranque con el PC
 
-- **✨ Nuevo:** 📦 **Bundles**: packs de varios juegos de Humble Bundle, Fanatical, IndieGala y otras webs, con lo que trae cada nivel, cuántos de sus juegos **ya tienes** y si alguno está en tu lista de deseados.
-- **⬆️ Mejora:** 🏷️ Las ofertas de todas las tiendas salen ya **en euros**, gracias a **IsThereAnyDeal**: el precio de ahora, el de antes y la rebaja. Y al añadir deseados, el buscador encuentra también juegos que no están en Steam (Fortnite, Genshin Impact…).
-- **✨ Nuevo:** 📅 Filtro por **año de lanzamiento**: los juegos de 2026, de 2025… o de una década entera. Si tienes activados los clásicos que te faltan, salen también los de esos años.
-- **✨ Nuevo:** 💾 Ordena por **lo que ocupa** cada juego: de mayor a menor o al revés, con el tamaño debajo de cada portada. En el desplegable de ordenar, arriba a la derecha.
-- **🔧 Arreglo:** Las **demos y playtests de Steam** que tienes instalados o has jugado ya salen todos en tu biblioteca (antes faltaban muchos).
-- **🔧 Arreglo:** 🟢 Tu elección de qué hace la ✕ (seguir en segundo plano, cerrar o preguntarte) ya no se pierde al actualizar la app.
-- **🔧 Arreglo:** 🎆 En «Tu año en juegos», la ranura de la moneda ya no se queda pintada encima del título.
+- **🔧 Arreglo:** 🎮 Tus juegos de **Epic Games** vuelven a salir con el **launcher nuevo de Epic** (diciembre de 2026), que había cambiado de sitio la lista de tus juegos. Y ahora también se ve lo que ocupa cada uno y cuándo jugaste por última vez.
+- **✨ Nuevo:** 🛟 **Red de seguridad para todos los launchers**: si uno se actualiza y de pronto no se pueden leer tus juegos, One More Coin sigue enseñando los de la última vez (hasta 30 días) y te avisa encima de la biblioteca. Así nada desaparece de un día para otro.
+- **⬆️ Mejora:** 🚀 En 🪙 → Ajustes eliges con dos botones si la app **se abre sola al encender el PC** o no, igual que eliges qué hace la ✕. Y si lo cambias desde Windows, la app lo enseña tal cual.
 
 **[📜 Todas las novedades, versión a versión →](NOVEDADES.md)**
 <!-- NOVEDADES:FIN -->
@@ -227,7 +223,7 @@ El botón **«Analizar mi equipo»** te dice si te conviene. Funciona desde un I
 | 🔍 **Filtros de todo tipo**: tienda, género, año de lanzamiento, cooperativo, PvP, sin estrenar, nota… y ordénalos hasta por lo que ocupan | ✍️ **Tu nivel y tu crítica** para cada juego |
 | 🔄 **Se actualiza sola**: tu biblioteca y la propia app | 🐢 **Modo ligero** para PCs antiguos, con **análisis de tu equipo** |
 | ➕ **Añade a mano** lo que una tienda no guarde en el PC | 📖 **Guía** de todo lo que hace, con un botón «Llévame» a cada cosa, y las **novedades** de cada versión |
-| 🟢 **Segundo plano** junto al reloj (opcional) y elige qué hace la ✕ de la ventana | 🗂️ **Tus listas** y 📌 **tu progreso** en cada juego, con sus filtros |
+| 🟢 **Segundo plano** junto al reloj (opcional), qué hace la ✕ y si se abre sola al encender el PC | 🗂️ **Tus listas** y 📌 **tu progreso** en cada juego, con sus filtros |
 | 🔔 **Avisos**: juegos gratis y ofertas nuevas, versión nueva, ofertas de tus deseados y deseados que ya tienes | 🧩 **Una sola carta** aunque tengas el juego en varias tiendas |
 
 <div align="center"><img src="capturas/24-guia-recorte.png" width="45%" alt="Guía de la app con todas sus funciones"><br><sub>La 📖 Guía (menú 🪙) explica cada función en dos líneas y te lleva a ella con «Llévame».</sub></div>
